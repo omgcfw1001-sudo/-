@@ -40,3 +40,21 @@
 #sxp-project .project-art{margin:0}
 @media(max-width:900px){.personal-feature{gap:28px;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}.case-metrics{grid-template-columns:1fr 1fr}.case-metrics>div:first-child{grid-column:1/-1}.case-metrics strong{font-size:2rem}}
 @media(max-width:690px){.personal-feature{grid-template-columns:1fr;gap:30px;padding-top:25px;padding-bottom:35px}.personal-visual{padding:25px 24px 20px}.original-shot{max-width:285px}.personal-feature h3{font-size:2rem}.case-metrics{grid-template-columns:1.4fr 1fr .85fr;gap:6px}.case-metrics>div:first-child{grid-column:auto}.case-metrics>div{padding:15px 8px}.case-metrics strong{font-size:clamp(1.2rem,5.4vw,2rem);letter-spacing:-1px}.case-metrics p{font-size:.62rem}.personal-feature .case-copy p{font-size:.88rem}#sxp-project{display:block;grid-column:auto}#sxp-project .project-art{margin-bottom:25px}}
+
+.strategy-intro{margin-bottom:32px;max-width:900px}
+.strategy-tags{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}
+.strategy-tags span{border-radius:30px;padding:5px 13px;font-size:.75rem;background:#e4dfed}
+.strategy-tags span:first-child{background:var(--lime)}
+.strategy-intro>p{font-size:1rem;line-height:1.9;max-width:780px}
+.strategy-why{display:grid;grid-template-columns:160px 1fr;gap:25px;border-top:1px solid #d1d1c9;margin-top:23px;padding-top:20px}
+.strategy-why h3,.video-workflow h3,.test-design h3{font-size:.9rem;font-weight:700;margin:0 0 8px}
+.strategy-why p,.version-strategy,.test-design p{font-size:.84rem;line-height:1.85;color:#60605a}
+.video-grid .version-strategy{margin:12px 0 14px}
+.version-strategy b{font-weight:600;color:#333}
+.video-workflow{margin-top:40px;padding-top:25px;border-top:1px solid #c9c9c1}
+.video-workflow ol{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;list-style:none;padding:0;margin:20px 0 0}
+.video-workflow li{font-size:.85rem}
+.video-workflow li span{display:block;color:#76766c;font-size:.62rem;letter-spacing:1px;margin-bottom:7px}
+.test-design{display:grid;grid-template-columns:1.8fr 1fr;gap:45px;padding-top:25px;margin-top:28px;border-top:1px solid #c9c9c1}
+.test-design .note{margin:0}
+@media(max-width:690px){.strategy-why,.test-design{grid-template-columns:1fr;gap:8px}.strategy-intro>p{font-size:.9rem}.video-workflow ol{grid-template-columns:1fr 1fr;gap:20px}.test-design{gap:20px}}
